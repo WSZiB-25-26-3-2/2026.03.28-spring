@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<div th:insert="fragments.html :: menu"></div>
+<p>Losowe imie:</p>
+<p th:text="${randomName}"></p>
+<br>
+<p>Wszystkie imiona:</p>
+<p th:each="name : ${names}" th:text="${name}"></p>
+
+<!--<div th:each="client : ${clients}">
+    <p th:text="${client.id}"></p>
+    <p th:text="${client.name}"></p>
+    <p th:text="${client.surname}"></p>
+</div>-->
+
+<p th:if="${randomName.equals('Adam')}">Wylosowal sie Adam !!</p>
+</body>
+</html>
